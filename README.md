@@ -2,6 +2,8 @@
 
 My personal site: work at Skypoint Cloud, personal projects, skills and contact.
 
+**Live:** https://abhishekgrama.vercel.app
+
 Built with **React 19, TypeScript and Vite**, plus [Motion](https://motion.dev) for the project-filter animations.
 
 - Animated intro and hero (an SVG contract page whose redlines strike through, signatures draw and a seal stamps down)
@@ -28,4 +30,4 @@ npm run preview   # serve the production build
 | `src/hooks/motion.ts` | `useInView` and `useCountUp` |
 | `src/styles.css` | Styles, colour tokens and animations |
 
-Deployed on Vercel (Vite preset: build `npm run build`, output `dist`).
+Deployed on Vercel from `main` (Vite preset: build `npm run build`, output `dist`). Every push to `main` redeploys.
