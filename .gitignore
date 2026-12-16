@@ -1,0 +1,7 @@
+node_modules
+dist
+.vercel
+.DS_Store
+
+# Résumé contains a phone number; keep it out of the public repo
+public/resume.pdf

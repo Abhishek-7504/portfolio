@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishek G A — Full-stack engineer</title>
+<meta name="claude:search" content="A personal portfolio website for a full-stack software engineer, with an animated contract page where redlines strike through, signatures draw and a seal stamps down. Visitors read work experience, count-up result figures, filterable personal projects with GitHub links, skills, education and contact links. Also called a developer portfolio, personal site or online resume.">
+<meta name="description" content="Abhishek G A — full-stack engineer building concurrency-safe backends, secure document processing and LLM pipelines. Experience at Skypoint Cloud and personal AI/ML projects.">
+<meta property="og:title" content="Abhishek G A — Full-stack engineer">
+<meta property="og:description" content="Concurrency-safe backends, secure document processing and LLM pipelines.">
+<meta name="theme-color" content="#04503a">
+<!-- Turn on motion before first paint, so the hero never flashes before its intro -->
+<script>
+// Before first paint: apply the saved light/dark choice, then turn on motion (unless reduced motion). The intro plays once per session.
+(function(){var d=document.documentElement;try{if(localStorage.getItem('mode')==='dark')d.dataset.mode='dark'}catch(e){}
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('js');try{if(!sessionStorage.getItem('intro-seen'))d.classList.add('intro')}catch(e){d.classList.add('intro')}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="root"></div>
+<noscript>This site needs JavaScript. Résumé: resume.pdf</noscript>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
