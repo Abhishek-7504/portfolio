@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { categories, projects, type Category, type Project } from '../data'
 import Reveal from './Reveal'
+import Doodle from './Doodle'
 
 function Body({ p }: { p: Project }) {
   if (!p.highlight || !p.body.includes(p.highlight)) return <p>{p.body}</p>
@@ -47,8 +48,13 @@ export default function Projects() {
                 exit={calm ? undefined : { opacity: 0, scale: 0.94, transition: { duration: 0.2 } }}
                 transition={{ type: 'spring', stiffness: 260, damping: 28, delay: calm ? 0 : Math.min(n, 5) * 0.05 }}
               >
-                <span className="kind">{p.kind}</span>
-                <h3>{p.title}</h3>
+                <div className="phead">
+                  <Doodle name={p.logo} label={p.title} className={p.featured && filter === 'all' ? 'big' : ''} />
+                  <div>
+                    <span className="kind">{p.kind}</span>
+                    <h3>{p.title}</h3>
+                  </div>
+                </div>
                 <Body p={p} />
                 <span className="stack">{p.stack}</span>
                 <div className="go">

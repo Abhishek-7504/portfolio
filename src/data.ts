@@ -1,3 +1,5 @@
+import type { DoodleName } from './components/Doodle'
+
 // All site content lives here. Edit this file to update the portfolio; components only render it.
 
 export const profile = {
@@ -71,36 +73,37 @@ export type Project = {
   links: { label: string; url: string }[]
   tags: Category[]
   featured?: boolean
+  logo: DoodleName
 }
 
 const gh = profile.github
 export const projects: Project[] = [
-  { id: 'smartmeet', featured: true, tags: ['ai', 'web'], title: 'SmartMeet AI', kind: 'IEEE project · team of 3 · Apr – Sep 2025',
+  { id: 'smartmeet', logo: 'agents', featured: true, tags: ['ai', 'web'], title: 'SmartMeet AI', kind: 'IEEE project · team of 3 · Apr – Sep 2025',
     body: 'A multi-agent LLM pipeline (LLaMA 3 via Ollama, run locally) that turns Google Meet transcripts into summaries, action items for each participant, and follow-up emails, served through a REST API. Includes a Chrome extension that captures live captions with MutationObserver.',
     stack: 'Python · LLaMA 3 · Ollama · REST · Chrome extension',
     links: [{ label: 'Team repo', url: 'https://github.com/kiranraj077/SmartMeet/' }, { label: 'Agent pipeline', url: gh + 'ai-agent' }] },
-  { id: 'address', tags: ['ai'], title: 'Property address classifier', kind: 'NLP · DistilBERT',
+  { id: 'address', logo: 'house-tag', tags: ['ai'], title: 'Property address classifier', kind: 'NLP · DistilBERT',
     body: 'Sorts noisy raw property-address text into five classes (flat, house or plot, land parcel, commercial unit, other). The fine-tuned DistilBERT model reached 93% validation accuracy.',
     highlight: '93% validation accuracy', stack: 'Python · Transformers · DistilBERT', links: [{ label: 'Code', url: gh + 'House-Classification' }] },
-  { id: 'workout', tags: ['web'], title: 'Personal workout tracker', kind: 'Web app · live',
+  { id: 'workout', logo: 'dumbbell', tags: ['web'], title: 'Personal workout tracker', kind: 'Web app · live',
     body: 'A responsive React app with a 30-day push/pull/legs planner, saved progress and weights, and workouts that unlock as you go.',
     stack: 'React · JavaScript · CSS', links: [{ label: 'Live site', url: 'https://consistency-builder.netlify.app/' }, { label: 'Code', url: gh + 'Personal-Workout-Tracker' }] },
-  { id: 'pdf', tags: ['ai'], title: 'PDF summariser', kind: 'NLP · abstractive summaries',
+  { id: 'pdf', logo: 'pdf', tags: ['ai'], title: 'PDF summariser', kind: 'NLP · abstractive summaries',
     body: 'Pulls text from any PDF page by page, splits it into chunks the model can take, and writes an abstractive summary with DistilBART.',
     stack: 'Python · PyPDF2 · Hugging Face', links: [{ label: 'Code', url: gh + 'PDF-Summariser' }] },
-  { id: 'stt', tags: ['mobile', 'ai'], title: 'Speech-to-text for Android', kind: 'Mobile · offline speech recognition',
+  { id: 'stt', logo: 'mic', tags: ['mobile', 'ai'], title: 'Speech-to-text for Android', kind: 'Mobile · offline speech recognition',
     body: 'An Android app that transcribes WAV audio on the device using Vosk models, with no cloud call.',
     stack: 'Java · Android · Vosk', links: [{ label: 'Code', url: gh + 'Speech-to-text-app' }] },
-  { id: 'ipl', tags: ['data'], title: 'IPL batting intent analysis', kind: 'Data analysis',
+  { id: 'ipl', logo: 'batsman', tags: ['data'], title: 'IPL batting intent analysis', kind: 'Data analysis',
     body: 'Uses IPL 2025 ball-by-ball data to split innings into phases, then compares strike rate, boundary and dot-ball percentages, and scoring by over.',
     stack: 'Python · pandas · Jupyter', links: [{ label: 'Code', url: gh + 'IPL-batter-analysis' }] },
-  { id: 'heart', tags: ['ai', 'data'], title: 'Heart disease risk', kind: 'ML · classification',
+  { id: 'heart', logo: 'heart', tags: ['ai', 'data'], title: 'Heart disease risk', kind: 'ML · classification',
     body: 'An end-to-end workflow on the UCI dataset: preprocessing, comparing several models with grid search, then evaluating with ROC-AUC and F1.',
     stack: 'Python · scikit-learn', links: [{ label: 'Code', url: gh + 'Heart-Disease-Classification' }] },
-  { id: 'segments', tags: ['ai', 'data'], title: 'Customer segmentation', kind: 'ML · clustering',
+  { id: 'segments', logo: 'clusters', tags: ['ai', 'data'], title: 'Customer segmentation', kind: 'ML · clustering',
     body: 'Groups mall customers with K-Means on income and spending score, so campaigns can be aimed at each segment.',
     stack: 'Python · scikit-learn', links: [{ label: 'Code', url: gh + 'Customer-Segmentation' }] },
-  { id: 'house', tags: ['ai', 'data'], title: 'House price prediction', kind: 'ML · regression',
+  { id: 'house', logo: 'house-price', tags: ['ai', 'data'], title: 'House price prediction', kind: 'ML · regression',
     body: 'Predicts house prices from rooms, age, median income and location with XGBoost.',
     stack: 'Python · XGBoost', links: [{ label: 'Code', url: gh + 'House-Price-Prediction' }] },
 ]
@@ -115,5 +118,15 @@ export const navLinks = [
   { id: 'work', label: 'Work' },
   { id: 'projects', label: 'Projects' },
   { id: 'skills', label: 'Skills', hideOnPhone: true },
+  { id: 'hobbies', label: 'Hobbies', hideOnPhone: true },
   { id: 'contact', label: 'Contact' },
+]
+
+export const hobbies: { name: string; line: string; doodle: DoodleName }[] = [
+  { name: 'Fitness & gym', line: 'In the gym', doodle: 'kettlebell' },
+  { name: 'Coding puzzles', line: 'DSA practice on LeetCode', doodle: 'code' },
+  { name: 'Football', line: 'On the pitch', doodle: 'football' },
+  { name: 'Badminton', line: 'On the court', doodle: 'shuttle' },
+  { name: 'Trekking', line: 'On the trail', doodle: 'mountain' },
+  { name: 'Bike rides', line: 'On the road', doodle: 'bike' },
 ]

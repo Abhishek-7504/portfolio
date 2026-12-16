@@ -6,6 +6,7 @@ import Figures from './components/Figures'
 import Work from './components/Work'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
+import Hobbies from './components/Hobbies'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
@@ -19,6 +20,7 @@ export default function App() {
       <Work />
       <Projects />
       <Skills />
+      <Hobbies />
       <Contact />
       <Footer />
       <Cursor />
