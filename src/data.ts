@@ -9,6 +9,7 @@ export const profile = {
   github: 'https://github.com/abhishek-7504/',
   linkedin: 'https://www.linkedin.com/in/abhishek-g-a-441436255/',
   resume: 'resume.pdf',
+  source: 'https://github.com/Abhishek-7504/portfolio',
 }
 
 export type Figure = { prefix?: string; value: number; decimals: number; suffix?: string; label: string }
