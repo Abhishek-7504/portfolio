@@ -105,15 +105,6 @@ export const projects: Project[] = [
     stack: 'Python · XGBoost', links: [{ label: 'Code', url: gh + 'House-Price-Prediction' }] },
 ]
 
-export const skills: { group: string; items: string }[] = [
-  { group: 'Languages', items: 'TypeScript / JavaScript, Python, SQL, Java' },
-  { group: 'Frontend', items: 'React 19, Vite' },
-  { group: 'Backend', items: 'Node.js, Express, REST APIs, Drizzle ORM, BullMQ job queues' },
-  { group: 'Databases', items: 'PostgreSQL, Redis / Valkey, MySQL' },
-  { group: 'Cloud & DevOps', items: 'GCP (Cloud Run, Vertex AI), Azure Document Intelligence, Docker, GitHub Actions, Vitest' },
-  { group: 'AI / ML', items: 'LLMs (Gemini, LLaMA), prompt engineering, multi-agent pipelines, OCR, embeddings, Claude Code' },
-]
-
 export const education = {
   school: 'Nitte Meenakshi Institute of Technology',
   degree: 'B.Tech, Information Science and Engineering · CGPA 7.48',
